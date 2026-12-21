@@ -1,0 +1,21 @@
+{
+  "schema": "stage07-manuscript-revision-v1",
+  "author": "Bamidele Akinwumi",
+  "affiliation": "University of Bradford",
+  "corresponding_email": "b.m.akinwumi@bradford.ac.uk",
+  "funding_and_competing_interest_confirmation": "User answered no to both, 21 December 2026",
+  "frozen_results_prose_and_tables_unchanged": true,
+  "frozen_results_word_objects_unchanged": true,
+  "presentation_only_markdown_change": "Figure 4 display asset moved into manuscript/figures; sealed result files not modified",
+  "base_author_review_sha256": "4a40285f9a657ed19951ca34a6ec579c5c43988330983317641efbda5c150f4d",
+  "frozen_repository_manuscript_blob": "5e7793509d972f874f10a851c798a73ab5489e30",
+  "source_data_commit": "eaabbf11f8d94e735299a82c245eec7ac972afc3",
+  "stage07_status": "exploratory simulated-chain development; not independent CCTV validation",
+  "old_stage05_stage06_decisions_changed": false,
+  "submitted": false,
+  "tables": 7,
+  "images": 6,
+  "abstract_words": 217,
+  "source_sha256": "255a00e0b4f675c209bef3811247153787aec850e7ca83fc1176a5857179e71d",
+  "docx_sha256": "9c1af334dca4be57b3a72c40b779c9902225546140fe3684c3bfc2ffee6fb2a0"
+}
